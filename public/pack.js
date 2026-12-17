@@ -1,0 +1,1 @@
+const PACK_NAME="first60-syr-v20";const PACK_ASSETS=["./", "./index.html", "./style.css", "./app.js", "./data.js", "./syracuse.js", "./roads.js", "./routing.js", "./status.js", "./directions.js", "./alerts.js", "./survival.js", "./diy.js", "./manifest.webmanifest", "./icon.svg", "./pack.js"];
